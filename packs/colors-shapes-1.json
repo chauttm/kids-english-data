@@ -1,0 +1,28 @@
+{
+  pack_id: "colors-shapes-1",
+  title: "Colors & Shapes",
+  icon: "🦁",
+  settings: { shuffle_questions: true, shuffle_options: true, enable_tts: true },
+  questions: [
+    {
+      id: "q1",
+      type: "multiple_choice",
+      prompt: "Which animal has a very long trunk?",
+      media: "🐘",
+      tts: "Which animal has a very long trunk?",
+      options: ["Elephant", "Rabbit", "Chicken", "Mouse"],
+      answer: "Elephant",
+      explanation: "An elephant uses its long trunk to breathe, smell, and drink water!"
+    },
+    {
+      id: "q2",
+      type: "fill_blank",
+      sentence: "A monkey loves to eat a yellow ____.",
+      media: "🐒🍌",
+      tts: "A monkey loves to eat a yellow banana.",
+      answer: "banana",
+      word_bank: ["banana", "rock", "cloud", "shoe"],
+      explanation: "A banana is a soft, yellow fruit, while rocks, clouds, and shoes are not food."
+    }
+    ]
+  }
