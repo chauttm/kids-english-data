@@ -1,0 +1,18 @@
+{
+  "packs": [
+    {
+      "id": "animals-nature-1",
+      "title": "Animals & Nature",
+      "icon": "🦁",
+      "color": "#FF9F1C",
+      "url": "packs/animals-nature-1.json"
+    },
+    {
+      "id": "colors-shapes-1",
+      "title": "Colors & Shapes",
+      "icon": "🎨",
+      "color": "#4EA8DE",
+      "url": "packs/colors-shapes-1.json"
+    }
+  ]
+}
