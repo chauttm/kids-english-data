@@ -1,84 +1,84 @@
 {
-  pack_id: "animals-nature-1",
-  title: "Animals & Nature",
-  icon: "🦁",
-  settings: { shuffle_questions: true, shuffle_options: true, enable_tts: true },
-  questions: [
+  "pack_id": "animals-nature-1",
+  "title": "Animals & Nature",
+  "icon": "🦁",
+  "settings": { "shuffle_questions": true, "shuffle_options": true, "enable_tts": true },
+  "questions": [
     {
-      id: "q1",
-      type: "multiple_choice",
-      prompt: "Which animal has a very long trunk?",
-      media: "🐘",
-      tts: "Which animal has a very long trunk?",
-      options: ["Elephant", "Rabbit", "Chicken", "Mouse"],
-      answer: "Elephant",
-      explanation: "An elephant uses its long trunk to breathe, smell, and drink water!"
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "Which animal has a very long trunk?",
+      "media": "🐘",
+      "tts": "Which animal has a very long trunk?",
+      "options": ["Elephant", "Rabbit", "Chicken", "Mouse"],
+      "answer": "Elephant",
+      "explanation": "An elephant uses its long trunk to breathe, smell, and drink water!"
     },
     {
-      id: "q2",
-      type: "fill_blank",
-      sentence: "A monkey loves to eat a yellow ____.",
-      media: "🐒🍌",
-      tts: "A monkey loves to eat a yellow banana.",
-      answer: "banana",
-      word_bank: ["banana", "rock", "cloud", "shoe"],
-      explanation: "A banana is a soft, yellow fruit, while rocks, clouds, and shoes are not food."
+      "id": "q2",
+      "type": "fill_blank",
+      "sentence": "A monkey loves to eat a yellow ____.",
+      "media": "🐒🍌",
+      "tts": "A monkey loves to eat a yellow banana.",
+      "answer": "banana",
+      "word_bank": ["banana", "rock", "cloud", "shoe"],
+      "explanation": "A banana is a soft, yellow fruit, while rocks, clouds, and shoes are not food."
     },
     {
-      id: "q3",
-      type: "scramble",
-      prompt: "Put the words in the right order:",
-      media: "🐧",
-      tts: "Penguins live in cold places.",
-      words: ["Penguins", "live", "in", "cold", "places."],
-      answer: "Penguins live in cold places.",
-      explanation: "Start with the subject 'Penguins', followed by 'live', and then 'in cold places.'"
+      "id": "q3",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🐧",
+      "tts": "Penguins live in cold places.",
+      "words": ["Penguins", "live", "in", "cold", "places."],
+      "answer": "Penguins live in cold places.",
+      "explanation": "Start with the subject 'Penguins', followed by 'live', and then 'in cold places.'"
     },
     {
-      id: "q4",
-      type: "matching_pairs",
-      prompt: "Match the pictures with the words:",
-      pairs: [
-        { id: "p1", left: "🦁", right: "lion" },
-        { id: "p2", left: "🌈", right: "rainbow" },
-        { id: "p3", left: "🍌", right: "banana" },
-        { id: "p4", left: "🐧", right: "penguin" }
+      "id": "q4",
+      "type": "matching_pairs",
+      "prompt": "Match the pictures with the words:",
+      "pairs": [
+        { "id": "p1", "left": "🦁", "right": "lion" },
+        { "id": "p2", "left": "🌈", "right": "rainbow" },
+        { "id": "p3", "left": "🍌", "right": "banana" },
+        { "id": "p4", "left": "🐧", "right": "penguin" }
       ],
-      explanation: "Great job matching every picture with its English name!"
+      "explanation": "Great job matching every picture with its English name!"
     },
     {
-      id: "q5",
-      type: "listen_and_pick",
-      prompt: "Tap the speaker and choose what you hear:",
-      tts: "elephant",
-      options: [
-        { label: "Elephant", media: "🐘" },
-        { label: "Lion", media: "🦁" },
-        { label: "Monkey", media: "🐒" },
-        { label: "Penguin", media: "🐧" }
+      "id": "q5",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "elephant",
+      "options": [
+        { "label": "Elephant", "media": "🐘" },
+        { "label": "Lion", "media": "🦁" },
+        { "label": "Monkey", "media": "🐒" },
+        { "label": "Penguin", "media": "🐧" }
       ],
-      answer: "Elephant",
-      explanation: "The voice said 'elephant', which matches 🐘."
+      "answer": "Elephant",
+      "explanation": "The voice said 'elephant', which matches 🐘."
     },
     {
-      id: "q6",
-      type: "word_builder",
-      prompt: "Spell the word for this picture:",
-      media: "🦁",
-      tts: "lion",
-      answer: "LION",
-      letters: ["L", "I", "O", "N", "A", "T"],
-      explanation: "L-I-O-N spells 'lion' 🦁."
+      "id": "q6",
+      "type": "word_builder",
+      "prompt": "Spell the word for this picture:",
+      "media": "🦁",
+      "tts": "lion",
+      "answer": "LION",
+      "letters": ["L", "I", "O", "N", "A", "T"],
+      "explanation": "L-I-O-N spells 'lion' 🦁."
     },
     {
-      id: "q7",
-      type: "true_false_flash",
-      prompt: "Is this true or false?",
-      media: "🍌",
-      statement: "This is a green apple.",
-      tts: "This is a green apple.",
-      answer: false,
-      explanation: "False! The picture shows a yellow banana 🍌, not a green apple 🍏."
+      "id": "q7",
+      "type": "true_false_flash",
+      "prompt": "Is this true or false?",
+      "media": "🍌",
+      "statement": "This is a green apple.",
+      "tts": "This is a green apple.",
+      "answer": false,
+      "explanation": "False! The picture shows a yellow banana 🍌, not a green apple 🍏."
     }
   ]
 }
