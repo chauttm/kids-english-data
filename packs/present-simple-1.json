@@ -1,0 +1,838 @@
+{
+  "pack_id": "present-simple-1",
+  "title": "Present Simple",
+  "icon": "📅",
+  "settings": {
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "enable_tts": true
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "He ____ up at seven every morning.",
+      "media": "⏰",
+      "options": [
+        "gets",
+        "get",
+        "getting",
+        "to get"
+      ],
+      "answer": "gets",
+      "explanation": "With 'he', add -s."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "I ____ in a small town.",
+      "media": "🏘️",
+      "options": [
+        "live",
+        "lives",
+        "living",
+        "am live"
+      ],
+      "answer": "live",
+      "explanation": "With 'I', use the base verb."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "My parents ____ in a hospital.",
+      "media": "🏥",
+      "options": [
+        "work",
+        "works",
+        "working",
+        "is work"
+      ],
+      "answer": "work",
+      "explanation": "'My parents' is plural: base verb."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "She ____ like spicy food.",
+      "media": "🌶️",
+      "options": [
+        "doesn't",
+        "don't",
+        "isn't",
+        "not"
+      ],
+      "answer": "doesn't",
+      "explanation": "The negative with 'she' is 'doesn't'."
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "____ you have any pets?",
+      "media": "🐕",
+      "options": [
+        "Do",
+        "Does",
+        "Are",
+        "Is"
+      ],
+      "answer": "Do",
+      "explanation": "Questions with 'you' use 'Do'."
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "____ the shop open on Sundays?",
+      "media": "🏪",
+      "options": [
+        "Does",
+        "Do",
+        "Are",
+        "Have"
+      ],
+      "answer": "Does",
+      "explanation": "'The shop' is singular: 'Does'."
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "The Moon ____ around the Earth.",
+      "media": "🌕",
+      "options": [
+        "goes",
+        "go",
+        "going",
+        "gos"
+      ],
+      "answer": "goes",
+      "explanation": "A fact; add -es to 'go'."
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "How often ____ your brother play games?",
+      "media": "🎮",
+      "options": [
+        "does",
+        "do",
+        "is",
+        "are"
+      ],
+      "answer": "does",
+      "explanation": "'Your brother' takes 'does'."
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "A bee ____ honey.",
+      "media": "🐝",
+      "options": [
+        "makes",
+        "make",
+        "making",
+        "to make"
+      ],
+      "answer": "makes",
+      "explanation": "'A bee' is singular."
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "Tom and Anna ____ French.",
+      "media": "🇫🇷",
+      "options": [
+        "speak",
+        "speaks",
+        "speaking",
+        "is speak"
+      ],
+      "answer": "speak",
+      "explanation": "Two people: base verb."
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "prompt": "My school ____ at half past three.",
+      "media": "🏫",
+      "options": [
+        "finishes",
+        "finish",
+        "finishs",
+        "finishing"
+      ],
+      "answer": "finishes",
+      "explanation": "Add -es after 'sh'."
+    },
+    {
+      "id": "q12",
+      "type": "multiple_choice",
+      "prompt": "We ____ eat meat.",
+      "media": "🥦",
+      "options": [
+        "don't",
+        "doesn't",
+        "aren't",
+        "isn't"
+      ],
+      "answer": "don't",
+      "explanation": "The negative with 'we' is 'don't'."
+    },
+    {
+      "id": "q13",
+      "type": "fill_blank",
+      "sentence": "She ____ her homework after dinner.",
+      "media": "📚",
+      "answer": "does",
+      "word_bank": [
+        "does",
+        "do",
+        "doing",
+        "dos"
+      ],
+      "explanation": "'She' + does."
+    },
+    {
+      "id": "q14",
+      "type": "fill_blank",
+      "sentence": "Birds ____ in the sky.",
+      "media": "🐦",
+      "answer": "fly",
+      "word_bank": [
+        "fly",
+        "flies",
+        "flying",
+        "flys"
+      ],
+      "explanation": "'Birds' is plural."
+    },
+    {
+      "id": "q15",
+      "type": "fill_blank",
+      "sentence": "The baby ____ a lot at night.",
+      "media": "👶",
+      "answer": "cries",
+      "word_bank": [
+        "cries",
+        "crys",
+        "cry",
+        "crying"
+      ],
+      "explanation": "Consonant + y changes to -ies."
+    },
+    {
+      "id": "q16",
+      "type": "fill_blank",
+      "sentence": "My dad ____ TV in the evening.",
+      "media": "📺",
+      "answer": "watches",
+      "word_bank": [
+        "watches",
+        "watchs",
+        "watch",
+        "watching"
+      ],
+      "explanation": "Add -es after 'ch'."
+    },
+    {
+      "id": "q17",
+      "type": "fill_blank",
+      "sentence": "I ____ like getting up early.",
+      "media": "😴",
+      "answer": "don't",
+      "word_bank": [
+        "don't",
+        "doesn't",
+        "isn't",
+        "aren't"
+      ],
+      "explanation": "'I' + don't."
+    },
+    {
+      "id": "q18",
+      "type": "fill_blank",
+      "sentence": "Where ____ your friends live?",
+      "media": "🗺️",
+      "answer": "do",
+      "word_bank": [
+        "do",
+        "does",
+        "are",
+        "is"
+      ],
+      "explanation": "'Your friends' is plural."
+    },
+    {
+      "id": "q19",
+      "type": "fill_blank",
+      "sentence": "Lucy ____ two sisters.",
+      "media": "👧",
+      "answer": "has",
+      "word_bank": [
+        "has",
+        "have",
+        "haves",
+        "having"
+      ],
+      "explanation": "'Have' becomes 'has'."
+    },
+    {
+      "id": "q20",
+      "type": "fill_blank",
+      "sentence": "He doesn't ____ coffee.",
+      "media": "☕",
+      "answer": "drink",
+      "word_bank": [
+        "drink",
+        "drinks",
+        "drinking",
+        "drank"
+      ],
+      "explanation": "After 'doesn't', use the base verb."
+    },
+    {
+      "id": "q21",
+      "type": "fill_blank",
+      "sentence": "I ____ a student.",
+      "media": "🎒",
+      "answer": "am",
+      "word_bank": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "explanation": "'I' + am."
+    },
+    {
+      "id": "q22",
+      "type": "fill_blank",
+      "sentence": "They ____ at home on Saturdays.",
+      "media": "🏠",
+      "answer": "are",
+      "word_bank": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "explanation": "'They' + are."
+    },
+    {
+      "id": "q23",
+      "type": "fill_blank",
+      "sentence": "She ____ goes to bed late. She does it every night.",
+      "media": "🌙",
+      "answer": "always",
+      "word_bank": [
+        "always",
+        "never",
+        "seldom",
+        "rarely"
+      ],
+      "explanation": "'Every night' means 'always'."
+    },
+    {
+      "id": "q24",
+      "type": "fill_blank",
+      "sentence": "My cat ____ on my bed every day.",
+      "media": "🐈",
+      "answer": "sleeps",
+      "word_bank": [
+        "sleeps",
+        "sleep",
+        "sleeping",
+        "to sleep"
+      ],
+      "explanation": "'My cat' is singular."
+    },
+    {
+      "id": "q25",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🪥",
+      "tts": "I brush my teeth every morning.",
+      "words": [
+        "I",
+        "brush",
+        "my",
+        "teeth",
+        "every",
+        "morning."
+      ],
+      "answer": "I brush my teeth every morning.",
+      "explanation": "Subject + base verb + object + time."
+    },
+    {
+      "id": "q26",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🎹",
+      "tts": "She does not play the piano.",
+      "words": [
+        "She",
+        "does",
+        "not",
+        "play",
+        "the",
+        "piano."
+      ],
+      "answer": "She does not play the piano.",
+      "explanation": "Subject + does not + base verb."
+    },
+    {
+      "id": "q27",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🍦",
+      "tts": "Do you like ice cream?",
+      "words": [
+        "Do",
+        "you",
+        "like",
+        "ice",
+        "cream?"
+      ],
+      "answer": "Do you like ice cream?",
+      "explanation": "Do + subject + base verb."
+    },
+    {
+      "id": "q28",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "💼",
+      "tts": "Where does he work?",
+      "words": [
+        "Where",
+        "does",
+        "he",
+        "work?"
+      ],
+      "answer": "Where does he work?",
+      "explanation": "Question word + does + subject + base verb."
+    },
+    {
+      "id": "q29",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🏃",
+      "tts": "He is never late for class.",
+      "words": [
+        "He",
+        "is",
+        "never",
+        "late",
+        "for",
+        "class."
+      ],
+      "answer": "He is never late for class.",
+      "explanation": "'Never' comes after the verb 'be'."
+    },
+    {
+      "id": "q30",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "👵",
+      "tts": "We often visit our grandparents.",
+      "words": [
+        "We",
+        "often",
+        "visit",
+        "our",
+        "grandparents."
+      ],
+      "answer": "We often visit our grandparents.",
+      "explanation": "Adverbs like 'often' usually come before the main verb."
+    },
+    {
+      "id": "q31",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🍱",
+      "tts": "What time do you have lunch?",
+      "words": [
+        "What",
+        "time",
+        "do",
+        "you",
+        "have",
+        "lunch?"
+      ],
+      "answer": "What time do you have lunch?",
+      "explanation": "What time + do + subject + base verb."
+    },
+    {
+      "id": "q32",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "👩‍🏫",
+      "tts": "My mother teaches English.",
+      "words": [
+        "My",
+        "mother",
+        "teaches",
+        "English."
+      ],
+      "answer": "My mother teaches English.",
+      "explanation": "'Teach' adds -es with a singular subject."
+    },
+    {
+      "id": "q33",
+      "type": "matching_pairs",
+      "prompt": "Match the verb with its he/she/it form:",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "go",
+          "right": "goes"
+        },
+        {
+          "id": "p2",
+          "left": "study",
+          "right": "studies"
+        },
+        {
+          "id": "p3",
+          "left": "wash",
+          "right": "washes"
+        },
+        {
+          "id": "p4",
+          "left": "play",
+          "right": "plays"
+        }
+      ],
+      "explanation": "Spelling depends on the end of the verb."
+    },
+    {
+      "id": "q34",
+      "type": "matching_pairs",
+      "prompt": "Match the subject with the correct ending:",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "I",
+          "right": "am a nurse."
+        },
+        {
+          "id": "p2",
+          "left": "He",
+          "right": "is a pilot."
+        },
+        {
+          "id": "p3",
+          "left": "They",
+          "right": "are farmers."
+        }
+      ],
+      "explanation": "'Be' changes with the subject."
+    },
+    {
+      "id": "q35",
+      "type": "matching_pairs",
+      "prompt": "Match the question with the answer:",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Do you swim?",
+          "right": "Yes, I do."
+        },
+        {
+          "id": "p2",
+          "left": "Does she swim?",
+          "right": "Yes, she does."
+        },
+        {
+          "id": "p3",
+          "left": "Is he a swimmer?",
+          "right": "Yes, he is."
+        },
+        {
+          "id": "p4",
+          "left": "Are they swimmers?",
+          "right": "Yes, they are."
+        }
+      ],
+      "explanation": "The short answer repeats the helping verb."
+    },
+    {
+      "id": "q36",
+      "type": "matching_pairs",
+      "prompt": "Match the person with the job they do:",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "A chef",
+          "right": "cooks food."
+        },
+        {
+          "id": "p2",
+          "left": "A doctor",
+          "right": "helps sick people."
+        },
+        {
+          "id": "p3",
+          "left": "A pilot",
+          "right": "flies planes."
+        },
+        {
+          "id": "p4",
+          "left": "A farmer",
+          "right": "grows crops."
+        }
+      ],
+      "explanation": "Use verb-s for one person."
+    },
+    {
+      "id": "q37",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "She reads books.",
+      "options": [
+        {
+          "label": "She reads books.",
+          "media": "📚"
+        },
+        {
+          "label": "She reads maps.",
+          "media": "🗺️"
+        },
+        {
+          "label": "She writes books.",
+          "media": "✍️"
+        },
+        {
+          "label": "She rides bikes.",
+          "media": "🚲"
+        }
+      ],
+      "answer": "She reads books.",
+      "explanation": "You heard 'reads books'."
+    },
+    {
+      "id": "q38",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "He washes the car.",
+      "options": [
+        {
+          "label": "He washes the car.",
+          "media": "🚗"
+        },
+        {
+          "label": "He watches the car.",
+          "media": "👀"
+        },
+        {
+          "label": "He washes the dog.",
+          "media": "🐕"
+        },
+        {
+          "label": "He washes the cup.",
+          "media": "☕"
+        }
+      ],
+      "answer": "He washes the car.",
+      "explanation": "'Washes' and 'watches' sound different."
+    },
+    {
+      "id": "q39",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "They don't eat fish.",
+      "options": [
+        {
+          "label": "They don't eat fish.",
+          "media": "🚫🐟"
+        },
+        {
+          "label": "They eat fish.",
+          "media": "🐟"
+        },
+        {
+          "label": "They don't eat meat.",
+          "media": "🚫🥩"
+        },
+        {
+          "label": "They don't catch fish.",
+          "media": "🎣"
+        }
+      ],
+      "answer": "They don't eat fish.",
+      "explanation": "You heard the negative 'don't eat'."
+    },
+    {
+      "id": "q40",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "Does he like dogs?",
+      "options": [
+        {
+          "label": "Does he like dogs?",
+          "media": "🐶"
+        },
+        {
+          "label": "Does he like frogs?",
+          "media": "🐸"
+        },
+        {
+          "label": "Do you like dogs?",
+          "media": "🐕"
+        },
+        {
+          "label": "Does he walk dogs?",
+          "media": "🦮"
+        }
+      ],
+      "answer": "Does he like dogs?",
+      "explanation": "You heard a question with 'Does he'."
+    },
+    {
+      "id": "q41",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "We live near the sea.",
+      "options": [
+        {
+          "label": "We live near the sea.",
+          "media": "🌊"
+        },
+        {
+          "label": "We live near the zoo.",
+          "media": "🦁"
+        },
+        {
+          "label": "We leave near three.",
+          "media": "🕒"
+        },
+        {
+          "label": "We live near a tree.",
+          "media": "🌳"
+        }
+      ],
+      "answer": "We live near the sea.",
+      "explanation": "Listen to the final word: 'sea'."
+    },
+    {
+      "id": "q42",
+      "type": "word_builder",
+      "prompt": "Spell the he/she/it form of 'carry':",
+      "media": "🧳",
+      "tts": "carries",
+      "answer": "CARRIES",
+      "letters": [
+        "C",
+        "A",
+        "R",
+        "R",
+        "I",
+        "E",
+        "S",
+        "Y",
+        "S"
+      ],
+      "explanation": "carry → carries."
+    },
+    {
+      "id": "q43",
+      "type": "word_builder",
+      "prompt": "Spell the he/she/it form of 'teach':",
+      "media": "👩‍🏫",
+      "tts": "teaches",
+      "answer": "TEACHES",
+      "letters": [
+        "T",
+        "E",
+        "A",
+        "C",
+        "H",
+        "E",
+        "S",
+        "S",
+        "I"
+      ],
+      "explanation": "teach → teaches."
+    },
+    {
+      "id": "q44",
+      "type": "word_builder",
+      "prompt": "Spell the he/she/it form of 'do':",
+      "media": "✅",
+      "tts": "does",
+      "answer": "DOES",
+      "letters": [
+        "D",
+        "O",
+        "E",
+        "S",
+        "S",
+        "Z"
+      ],
+      "explanation": "do → does."
+    },
+    {
+      "id": "q45",
+      "type": "word_builder",
+      "prompt": "Spell the he/she/it form of 'have':",
+      "media": "🎁",
+      "tts": "has",
+      "answer": "HAS",
+      "letters": [
+        "H",
+        "A",
+        "S",
+        "V",
+        "E"
+      ],
+      "explanation": "have → has."
+    },
+    {
+      "id": "q46",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "⚽",
+      "statement": "He play football on Fridays.",
+      "tts": "He play football on Fridays.",
+      "answer": false,
+      "explanation": "Say: 'He plays football on Fridays.'"
+    },
+    {
+      "id": "q47",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "🌇",
+      "statement": "The sun sets in the west.",
+      "tts": "The sun sets in the west.",
+      "answer": true,
+      "explanation": "A fact with a singular subject takes -s."
+    },
+    {
+      "id": "q48",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "🥛",
+      "statement": "Does she likes milk?",
+      "tts": "Does she likes milk?",
+      "answer": false,
+      "explanation": "Say: 'Does she like milk?'"
+    },
+    {
+      "id": "q49",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "🏡",
+      "statement": "My friends don't live here.",
+      "tts": "My friends don't live here.",
+      "answer": true,
+      "explanation": "A plural subject takes 'don't'."
+    },
+    {
+      "id": "q50",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "🚌",
+      "statement": "I am go to school by bus.",
+      "tts": "I am go to school by bus.",
+      "answer": false,
+      "explanation": "Say: 'I go to school by bus.'"
+    }
+  ]
+}

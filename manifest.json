@@ -8,18 +8,25 @@
       "url": "packs/animals-nature-1.json"
     },
     {
-      "id": "colors-shapes-1",
-      "title": "Colors & Shapes",
-      "icon": "🎨",
-      "color": "#4EA8DE",
-      "url": "packs/colors-shapes-1.json"
-    },
-    {
       "id": "past-simple-vs-present-perfect-1",
-      "title": "Past Simple vs Present Perfect",
+      "title": "Past Simple vs. Present Perfect",
       "icon": "⏳",
       "color": "#4EA8DE",
       "url": "packs/past-simple-vs-present-perfect-1.json"
+    },
+    {
+      "id": "present-simple-vs-continuous-1",
+      "title": "Present Simple vs. Present Continuous",
+      "icon": "🏃",
+      "color": "#FF9F1C",
+      "url": "packs/present-simple-vs-continuous-1.json"
+    },
+    {
+      "id": "present-simple-1",
+      "title": "Present Simple",
+      "icon": "📅",
+      "color": "#4EA8DE",
+      "url": "packs/present-simple-1.json"
     }
   ]
 }

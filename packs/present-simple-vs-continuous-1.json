@@ -1,0 +1,847 @@
+{
+  "pack_id": "present-simple-vs-continuous-1",
+  "title": "Present Simple vs Present Continuous",
+  "icon": "🏃",
+  "settings": {
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "enable_tts": true
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "She ____ to school every day.",
+      "media": "🏫",
+      "options": [
+        "walks",
+        "is walking",
+        "walk",
+        "walking"
+      ],
+      "answer": "walks",
+      "explanation": "'Every day' shows a habit: Present Simple."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Be quiet! The baby ____.",
+      "media": "👶",
+      "options": [
+        "is sleeping",
+        "sleeps",
+        "sleep",
+        "sleeping"
+      ],
+      "answer": "is sleeping",
+      "explanation": "It is happening now: Present Continuous."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Water ____ at 100 degrees Celsius at sea level.",
+      "media": "💧",
+      "options": [
+        "boils",
+        "is boiling",
+        "boil",
+        "boiling"
+      ],
+      "answer": "boils",
+      "explanation": "Facts take the Present Simple."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "Look! It ____.",
+      "media": "❄️",
+      "options": [
+        "is snowing",
+        "snows",
+        "snow",
+        "snowing"
+      ],
+      "answer": "is snowing",
+      "explanation": "'Look!' points to something happening now."
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "I ____ what you mean.",
+      "media": "💡",
+      "options": [
+        "understand",
+        "am understanding",
+        "understands",
+        "understanding"
+      ],
+      "answer": "understand",
+      "explanation": "'Understand' is a state verb and is not normally continuous."
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "What ____ right now?",
+      "media": "❓",
+      "options": [
+        "are you doing",
+        "do you do",
+        "you are doing",
+        "are you do"
+      ],
+      "answer": "are you doing",
+      "explanation": "'Right now' needs the Present Continuous."
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "What ____ for a living? Are you a teacher?",
+      "media": "💼",
+      "options": [
+        "do you do",
+        "are you doing",
+        "does you do",
+        "you do"
+      ],
+      "answer": "do you do",
+      "explanation": "Asking about a job uses the Present Simple."
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "My father usually drives to work, but this week he ____ the bus.",
+      "media": "🚌",
+      "options": [
+        "is taking",
+        "takes",
+        "take",
+        "taking"
+      ],
+      "answer": "is taking",
+      "explanation": "A temporary change 'this week' takes the Present Continuous."
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "The sun ____ in the east.",
+      "media": "🌅",
+      "options": [
+        "rises",
+        "is rising",
+        "rise",
+        "rising"
+      ],
+      "answer": "rises",
+      "explanation": "This is always true: Present Simple."
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "Listen! Someone ____ the piano.",
+      "media": "🎹",
+      "options": [
+        "is playing",
+        "plays",
+        "play",
+        "playing"
+      ],
+      "answer": "is playing",
+      "explanation": "You can hear it now: Present Continuous."
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "prompt": "This soup ____ delicious.",
+      "media": "🍲",
+      "options": [
+        "tastes",
+        "is tasting",
+        "taste",
+        "tasting"
+      ],
+      "answer": "tastes",
+      "explanation": "When 'taste' describes a quality, it is a state verb."
+    },
+    {
+      "id": "q12",
+      "type": "multiple_choice",
+      "prompt": "They ____ TV on Mondays.",
+      "media": "📺",
+      "options": [
+        "don't watch",
+        "aren't watching",
+        "doesn't watch",
+        "not watch"
+      ],
+      "answer": "don't watch",
+      "explanation": "A routine with 'on Mondays' takes the Present Simple."
+    },
+    {
+      "id": "q13",
+      "type": "fill_blank",
+      "sentence": "He ____ his teeth twice a day.",
+      "media": "🪥",
+      "answer": "brushes",
+      "word_bank": [
+        "brushes",
+        "is brushing",
+        "brush",
+        "brushing"
+      ],
+      "explanation": "A daily habit with 'he' adds -es."
+    },
+    {
+      "id": "q14",
+      "type": "fill_blank",
+      "sentence": "We are ____ dinner at the moment.",
+      "media": "🍝",
+      "answer": "having",
+      "word_bank": [
+        "having",
+        "have",
+        "has",
+        "haves"
+      ],
+      "explanation": "'Are' + verb-ing. 'Have dinner' is an action."
+    },
+    {
+      "id": "q15",
+      "type": "fill_blank",
+      "sentence": "I ____ a new bike. It is red.",
+      "media": "🚲",
+      "answer": "have",
+      "word_bank": [
+        "have",
+        "am having",
+        "has",
+        "having"
+      ],
+      "explanation": "'Have' for possession is a state verb."
+    },
+    {
+      "id": "q16",
+      "type": "fill_blank",
+      "sentence": "Shh! I ____ studying.",
+      "media": "🤫",
+      "answer": "am",
+      "word_bank": [
+        "am",
+        "do",
+        "is",
+        "be"
+      ],
+      "explanation": "I + am + verb-ing."
+    },
+    {
+      "id": "q17",
+      "type": "fill_blank",
+      "sentence": "____ your sister like chocolate?",
+      "media": "🍫",
+      "answer": "Does",
+      "word_bank": [
+        "Does",
+        "Is",
+        "Do",
+        "Are"
+      ],
+      "explanation": "'Like' is a state verb; use 'does' with 'your sister'."
+    },
+    {
+      "id": "q18",
+      "type": "fill_blank",
+      "sentence": "____ they playing outside now?",
+      "media": "⚽",
+      "answer": "Are",
+      "word_bank": [
+        "Are",
+        "Do",
+        "Does",
+        "Is"
+      ],
+      "explanation": "Present Continuous question: Are + they + verb-ing."
+    },
+    {
+      "id": "q19",
+      "type": "fill_blank",
+      "sentence": "She ____ not eat meat. She is a vegetarian.",
+      "media": "🥗",
+      "answer": "does",
+      "word_bank": [
+        "does",
+        "is",
+        "do",
+        "are"
+      ],
+      "explanation": "Present Simple negative: does not + base verb."
+    },
+    {
+      "id": "q20",
+      "type": "fill_blank",
+      "sentence": "The children are ____ in the pool right now.",
+      "media": "🏊",
+      "answer": "swimming",
+      "word_bank": [
+        "swimming",
+        "swim",
+        "swims",
+        "swiming"
+      ],
+      "explanation": "Double the 'm' before -ing."
+    },
+    {
+      "id": "q21",
+      "type": "fill_blank",
+      "sentence": "I ____ get up at six o'clock.",
+      "media": "⏰",
+      "answer": "usually",
+      "word_bank": [
+        "usually",
+        "now",
+        "currently",
+        "still now"
+      ],
+      "explanation": "'Usually' shows a habit."
+    },
+    {
+      "id": "q22",
+      "type": "fill_blank",
+      "sentence": "He is staying with his aunt ____ the moment.",
+      "media": "🏡",
+      "answer": "at",
+      "word_bank": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "explanation": "The expression is 'at the moment'."
+    },
+    {
+      "id": "q23",
+      "type": "fill_blank",
+      "sentence": "Cats ____ milk, but this cat is drinking water.",
+      "media": "🐱",
+      "answer": "like",
+      "word_bank": [
+        "like",
+        "are liking",
+        "likes",
+        "liking"
+      ],
+      "explanation": "'Cats' is plural, and 'like' is a state verb."
+    },
+    {
+      "id": "q24",
+      "type": "fill_blank",
+      "sentence": "My brother always ____ up late on Sundays.",
+      "media": "🛌",
+      "answer": "wakes",
+      "word_bank": [
+        "wakes",
+        "waking",
+        "wake",
+        "is wake"
+      ],
+      "explanation": "A habit with 'he' takes -s."
+    },
+    {
+      "id": "q25",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🎾",
+      "tts": "She plays tennis on Saturdays.",
+      "words": [
+        "She",
+        "plays",
+        "tennis",
+        "on",
+        "Saturdays."
+      ],
+      "answer": "She plays tennis on Saturdays.",
+      "explanation": "Subject + verb-s for a habit."
+    },
+    {
+      "id": "q26",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "📖",
+      "tts": "I am reading a book now.",
+      "words": [
+        "I",
+        "am",
+        "reading",
+        "a",
+        "book",
+        "now."
+      ],
+      "answer": "I am reading a book now.",
+      "explanation": "Subject + am + verb-ing."
+    },
+    {
+      "id": "q27",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🗣️",
+      "tts": "Do you speak English?",
+      "words": [
+        "Do",
+        "you",
+        "speak",
+        "English?"
+      ],
+      "answer": "Do you speak English?",
+      "explanation": "Do + subject + base verb."
+    },
+    {
+      "id": "q28",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🍳",
+      "tts": "What are you cooking?",
+      "words": [
+        "What",
+        "are",
+        "you",
+        "cooking?"
+      ],
+      "answer": "What are you cooking?",
+      "explanation": "Question word + are + subject + verb-ing."
+    },
+    {
+      "id": "q29",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "☕",
+      "tts": "He does not drink coffee.",
+      "words": [
+        "He",
+        "does",
+        "not",
+        "drink",
+        "coffee."
+      ],
+      "answer": "He does not drink coffee.",
+      "explanation": "Subject + does not + base verb."
+    },
+    {
+      "id": "q30",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🙉",
+      "tts": "They are not listening to me.",
+      "words": [
+        "They",
+        "are",
+        "not",
+        "listening",
+        "to",
+        "me."
+      ],
+      "answer": "They are not listening to me.",
+      "explanation": "Subject + are not + verb-ing."
+    },
+    {
+      "id": "q31",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🏢",
+      "tts": "Where does your uncle work?",
+      "words": [
+        "Where",
+        "does",
+        "your",
+        "uncle",
+        "work?"
+      ],
+      "answer": "Where does your uncle work?",
+      "explanation": "Where + does + subject + base verb."
+    },
+    {
+      "id": "q32",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🐶",
+      "tts": "Is the dog chasing a ball?",
+      "words": [
+        "Is",
+        "the",
+        "dog",
+        "chasing",
+        "a",
+        "ball?"
+      ],
+      "answer": "Is the dog chasing a ball?",
+      "explanation": "Is + subject + verb-ing."
+    },
+    {
+      "id": "q33",
+      "type": "matching_pairs",
+      "prompt": "Match the verb with its -ing form:",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "run",
+          "right": "running"
+        },
+        {
+          "id": "p2",
+          "left": "write",
+          "right": "writing"
+        },
+        {
+          "id": "p3",
+          "left": "lie",
+          "right": "lying"
+        },
+        {
+          "id": "p4",
+          "left": "play",
+          "right": "playing"
+        }
+      ],
+      "explanation": "Watch the spelling changes before -ing."
+    },
+    {
+      "id": "q34",
+      "type": "matching_pairs",
+      "prompt": "Match the verb with its he/she/it form:",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "go",
+          "right": "goes"
+        },
+        {
+          "id": "p2",
+          "left": "study",
+          "right": "studies"
+        },
+        {
+          "id": "p3",
+          "left": "watch",
+          "right": "watches"
+        },
+        {
+          "id": "p4",
+          "left": "have",
+          "right": "has"
+        }
+      ],
+      "explanation": "These are third person singular forms."
+    },
+    {
+      "id": "q35",
+      "type": "matching_pairs",
+      "prompt": "Match the subject with the rest of the sentence:",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "I",
+          "right": "am cooking now."
+        },
+        {
+          "id": "p2",
+          "left": "My mum",
+          "right": "is singing now."
+        },
+        {
+          "id": "p3",
+          "left": "My friends",
+          "right": "swim every Friday."
+        },
+        {
+          "id": "p4",
+          "left": "The shop",
+          "right": "opens at nine."
+        }
+      ],
+      "explanation": "The verb must agree with the subject."
+    },
+    {
+      "id": "q36",
+      "type": "matching_pairs",
+      "prompt": "Match the sentence with its use:",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "I walk to work.",
+          "right": "a habit"
+        },
+        {
+          "id": "p2",
+          "left": "I am walking to work.",
+          "right": "happening now"
+        },
+        {
+          "id": "p3",
+          "left": "Ice melts in the sun.",
+          "right": "a general fact"
+        },
+        {
+          "id": "p4",
+          "left": "I am living with Sam this month.",
+          "right": "a temporary situation"
+        }
+      ],
+      "explanation": "Each use points to a tense."
+    },
+    {
+      "id": "q37",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "He plays football.",
+      "options": [
+        {
+          "label": "He plays football.",
+          "media": "⚽"
+        },
+        {
+          "label": "He is playing football.",
+          "media": "🏃"
+        },
+        {
+          "label": "He plays volleyball.",
+          "media": "🏐"
+        },
+        {
+          "label": "He played football.",
+          "media": "🥅"
+        }
+      ],
+      "answer": "He plays football.",
+      "explanation": "You heard the Present Simple 'plays'."
+    },
+    {
+      "id": "q38",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "She is dancing.",
+      "options": [
+        {
+          "label": "She is dancing.",
+          "media": "💃"
+        },
+        {
+          "label": "She dances.",
+          "media": "🩰"
+        },
+        {
+          "label": "She is singing.",
+          "media": "🎤"
+        },
+        {
+          "label": "She was dancing.",
+          "media": "🕺"
+        }
+      ],
+      "answer": "She is dancing.",
+      "explanation": "You heard 'is dancing'."
+    },
+    {
+      "id": "q39",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "They are eating apples.",
+      "options": [
+        {
+          "label": "They are eating apples.",
+          "media": "🍎"
+        },
+        {
+          "label": "They eat apples.",
+          "media": "🍏"
+        },
+        {
+          "label": "They are eating oranges.",
+          "media": "🍊"
+        },
+        {
+          "label": "They ate apples.",
+          "media": "🥧"
+        }
+      ],
+      "answer": "They are eating apples.",
+      "explanation": "You heard 'are eating'."
+    },
+    {
+      "id": "q40",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "Does it rain a lot?",
+      "options": [
+        {
+          "label": "Does it rain a lot?",
+          "media": "🌧️"
+        },
+        {
+          "label": "Is it raining a lot?",
+          "media": "☔"
+        },
+        {
+          "label": "Did it rain a lot?",
+          "media": "🌦️"
+        },
+        {
+          "label": "Does it snow a lot?",
+          "media": "🌨️"
+        }
+      ],
+      "answer": "Does it rain a lot?",
+      "explanation": "This is a Present Simple question."
+    },
+    {
+      "id": "q41",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "I am not working today.",
+      "options": [
+        {
+          "label": "I am not working today.",
+          "media": "🏖️"
+        },
+        {
+          "label": "I am working today.",
+          "media": "💻"
+        },
+        {
+          "label": "I do not work today.",
+          "media": "📅"
+        },
+        {
+          "label": "I am not walking today.",
+          "media": "🚶"
+        }
+      ],
+      "answer": "I am not working today.",
+      "explanation": "You heard 'am not working'."
+    },
+    {
+      "id": "q42",
+      "type": "word_builder",
+      "prompt": "Spell the -ing form of 'swim':",
+      "media": "🏊",
+      "tts": "swimming",
+      "answer": "SWIMMING",
+      "letters": [
+        "S",
+        "W",
+        "I",
+        "M",
+        "M",
+        "I",
+        "N",
+        "G",
+        "A",
+        "E"
+      ],
+      "explanation": "swim → swimming (double m)."
+    },
+    {
+      "id": "q43",
+      "type": "word_builder",
+      "prompt": "Spell the -ing form of 'make':",
+      "media": "🎂",
+      "tts": "making",
+      "answer": "MAKING",
+      "letters": [
+        "M",
+        "A",
+        "K",
+        "I",
+        "N",
+        "G",
+        "E",
+        "K"
+      ],
+      "explanation": "make → making (drop the e)."
+    },
+    {
+      "id": "q44",
+      "type": "word_builder",
+      "prompt": "Spell the he/she/it form of 'fly':",
+      "media": "🐦",
+      "tts": "flies",
+      "answer": "FLIES",
+      "letters": [
+        "F",
+        "L",
+        "I",
+        "E",
+        "S",
+        "Y",
+        "S"
+      ],
+      "explanation": "fly → flies."
+    },
+    {
+      "id": "q45",
+      "type": "word_builder",
+      "prompt": "Spell the -ing form of 'sit':",
+      "media": "🪑",
+      "tts": "sitting",
+      "answer": "SITTING",
+      "letters": [
+        "S",
+        "I",
+        "T",
+        "T",
+        "I",
+        "N",
+        "G",
+        "E",
+        "A"
+      ],
+      "explanation": "sit → sitting (double t)."
+    },
+    {
+      "id": "q46",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "🙋",
+      "statement": "She is knowing the answer.",
+      "tts": "She is knowing the answer.",
+      "answer": false,
+      "explanation": "'Know' is a state verb. Say: 'She knows the answer.'"
+    },
+    {
+      "id": "q47",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "🌍",
+      "statement": "The Earth goes around the Sun.",
+      "tts": "The Earth goes around the Sun.",
+      "answer": true,
+      "explanation": "A fact takes the Present Simple."
+    },
+    {
+      "id": "q48",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "🕷️",
+      "statement": "He don't like spiders.",
+      "tts": "He don't like spiders.",
+      "answer": false,
+      "explanation": "Say: 'He doesn't like spiders.'"
+    },
+    {
+      "id": "q49",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "🚏",
+      "statement": "We are waiting for the bus now.",
+      "tts": "We are waiting for the bus now.",
+      "answer": true,
+      "explanation": "An action happening now takes the Present Continuous."
+    },
+    {
+      "id": "q50",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "👂",
+      "statement": "Do you listening to me?",
+      "tts": "Do you listening to me?",
+      "answer": false,
+      "explanation": "Say: 'Are you listening to me?'"
+    }
+  ]
+}
