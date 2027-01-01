@@ -1,0 +1,878 @@
+{
+  "pack_id": "past-simple-vs-present-perfect-1",
+  "title": "Past Simple vs Present Perfect",
+  "icon": "⏳",
+  "settings": {
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "enable_tts": true
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "I ____ my grandparents last weekend.",
+      "media": "👵👴",
+      "tts": "I blank my grandparents last weekend.",
+      "options": [
+        "visited",
+        "have visited",
+        "visit",
+        "have visit"
+      ],
+      "answer": "visited",
+      "explanation": "'Last weekend' is a finished time, so use the past simple."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "She ____ sushi before. This is her first time.",
+      "media": "🍣",
+      "tts": "She blank sushi before. This is her first time.",
+      "options": [
+        "has never eaten",
+        "never ate yesterday",
+        "is never eating",
+        "have never eaten"
+      ],
+      "answer": "has never eaten",
+      "explanation": "Experience up to now uses the present perfect. 'She' takes 'has'."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "When ____ to this city?",
+      "media": "🏙️",
+      "tts": "When blank to this city?",
+      "options": [
+        "did you move",
+        "have you moved",
+        "you moved",
+        "have you move"
+      ],
+      "answer": "did you move",
+      "explanation": "'When' asks about a specific past time, so use the past simple."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "We ____ in this house since 2015.",
+      "media": "🏠",
+      "tts": "We blank in this house since 2015.",
+      "options": [
+        "have lived",
+        "lived",
+        "live",
+        "are living"
+      ],
+      "answer": "have lived",
+      "explanation": "'Since 2015' shows a situation that started in the past and continues now."
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "Shakespeare ____ many plays.",
+      "media": "🎭",
+      "tts": "Shakespeare blank many plays.",
+      "options": [
+        "wrote",
+        "has written",
+        "writes",
+        "has wrote"
+      ],
+      "answer": "wrote",
+      "explanation": "Shakespeare is dead, so his writing is completely finished: past simple."
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "I can't open the door. I ____ my key.",
+      "media": "🔑",
+      "tts": "I can't open the door. I blank my key.",
+      "options": [
+        "have lost",
+        "lose",
+        "have lose",
+        "am losing"
+      ],
+      "answer": "have lost",
+      "explanation": "The past action has a result now: you can't get in."
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "____ your homework yet?",
+      "media": "📚",
+      "tts": "blank your homework yet?",
+      "options": [
+        "Have you finished",
+        "Did you finished",
+        "Have you finish",
+        "Are you finish"
+      ],
+      "answer": "Have you finished",
+      "explanation": "'Yet' is typically used with the present perfect in questions."
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "He ____ to Japan three years ago.",
+      "media": "🗾",
+      "tts": "He blank to Japan three years ago.",
+      "options": [
+        "went",
+        "has gone",
+        "has been",
+        "goes"
+      ],
+      "answer": "went",
+      "explanation": "'Ago' always points to a finished time: past simple."
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "It is the best film I ____.",
+      "media": "🎬",
+      "tts": "It is the best film I blank.",
+      "options": [
+        "have ever seen",
+        "ever saw yesterday",
+        "have ever saw",
+        "am ever seeing"
+      ],
+      "answer": "have ever seen",
+      "explanation": "After a superlative, use the present perfect with 'ever' for experience up to now."
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "They ____ married for ten years, and they are still very happy.",
+      "media": "💍",
+      "tts": "They blank married for ten years, and they are still very happy.",
+      "options": [
+        "have been",
+        "were",
+        "are",
+        "has been"
+      ],
+      "answer": "have been",
+      "explanation": "The marriage started in the past and continues, so use the present perfect."
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "prompt": "I ____ Tom at the party last night.",
+      "media": "🎉",
+      "tts": "I blank Tom at the party last night.",
+      "options": [
+        "saw",
+        "have seen",
+        "have saw",
+        "see"
+      ],
+      "answer": "saw",
+      "explanation": "'Last night' is a finished time."
+    },
+    {
+      "id": "q12",
+      "type": "multiple_choice",
+      "prompt": "Look! Someone ____ the window.",
+      "media": "🪟",
+      "tts": "Look! Someone blank the window.",
+      "options": [
+        "has broken",
+        "breaks",
+        "has broke",
+        "have broken"
+      ],
+      "answer": "has broken",
+      "explanation": "This is new information with a visible result now."
+    },
+    {
+      "id": "q13",
+      "type": "fill_blank",
+      "sentence": "I have ____ finished my lunch.",
+      "media": "🍽️",
+      "tts": "I have just finished my lunch.",
+      "answer": "just",
+      "word_bank": [
+        "just",
+        "yesterday",
+        "ago",
+        "last"
+      ],
+      "explanation": "'Just' goes between 'have' and the past participle."
+    },
+    {
+      "id": "q14",
+      "type": "fill_blank",
+      "sentence": "She ____ to Paris in 2019.",
+      "media": "🗼",
+      "tts": "She went to Paris in 2019.",
+      "answer": "went",
+      "word_bank": [
+        "went",
+        "gone",
+        "has gone",
+        "goes"
+      ],
+      "explanation": "'In 2019' is a finished time: past simple."
+    },
+    {
+      "id": "q15",
+      "type": "fill_blank",
+      "sentence": "We have known each other ____ five years.",
+      "media": "🤝",
+      "tts": "We have known each other for five years.",
+      "answer": "for",
+      "word_bank": [
+        "for",
+        "since",
+        "ago",
+        "during"
+      ],
+      "explanation": "Use 'for' with a length of time."
+    },
+    {
+      "id": "q16",
+      "type": "fill_blank",
+      "sentence": "He has worked here ____ Monday.",
+      "media": "💼",
+      "tts": "He has worked here since Monday.",
+      "answer": "since",
+      "word_bank": [
+        "since",
+        "for",
+        "ago",
+        "in"
+      ],
+      "explanation": "Use 'since' with a starting point."
+    },
+    {
+      "id": "q17",
+      "type": "fill_blank",
+      "sentence": "I started this book two days ____.",
+      "media": "📖",
+      "tts": "I started this book two days ago.",
+      "answer": "ago",
+      "word_bank": [
+        "ago",
+        "since",
+        "for",
+        "already"
+      ],
+      "explanation": "'Ago' counts back from now and takes the past simple."
+    },
+    {
+      "id": "q18",
+      "type": "fill_blank",
+      "sentence": "Have you ____ ridden a horse?",
+      "media": "🐎",
+      "tts": "Have you ever ridden a horse?",
+      "answer": "ever",
+      "word_bank": [
+        "ever",
+        "ago",
+        "yesterday",
+        "last"
+      ],
+      "explanation": "'Ever' means at any time in your life."
+    },
+    {
+      "id": "q19",
+      "type": "fill_blank",
+      "sentence": "The train hasn't arrived ____.",
+      "media": "🚆",
+      "tts": "The train hasn't arrived yet.",
+      "answer": "yet",
+      "word_bank": [
+        "yet",
+        "ago",
+        "yesterday",
+        "since"
+      ],
+      "explanation": "'Yet' goes at the end of negative sentences."
+    },
+    {
+      "id": "q20",
+      "type": "fill_blank",
+      "sentence": "They have ____ eaten, so they are not hungry.",
+      "media": "🍕",
+      "tts": "They have already eaten, so they are not hungry.",
+      "answer": "already",
+      "word_bank": [
+        "already",
+        "yet",
+        "ago",
+        "last"
+      ],
+      "explanation": "'Already' shows something happened before now."
+    },
+    {
+      "id": "q21",
+      "type": "fill_blank",
+      "sentence": "Did you ____ the match yesterday?",
+      "media": "⚽",
+      "tts": "Did you watch the match yesterday?",
+      "answer": "watch",
+      "word_bank": [
+        "watch",
+        "watched",
+        "watching",
+        "watches"
+      ],
+      "explanation": "After 'did', use the base form."
+    },
+    {
+      "id": "q22",
+      "type": "fill_blank",
+      "sentence": "My sister has ____ three emails this morning, and it is still morning.",
+      "media": "📧",
+      "tts": "My sister has written three emails this morning, and it is still morning.",
+      "answer": "written",
+      "word_bank": [
+        "written",
+        "wrote",
+        "write",
+        "writing"
+      ],
+      "explanation": "The time period is not finished, so use 'has' + past participle."
+    },
+    {
+      "id": "q23",
+      "type": "fill_blank",
+      "sentence": "I ____ my leg when I was a child.",
+      "media": "🦵",
+      "tts": "I broke my leg when I was a child.",
+      "answer": "broke",
+      "word_bank": [
+        "broke",
+        "broken",
+        "have broken",
+        "break"
+      ],
+      "explanation": "'When I was a child' is a finished time."
+    },
+    {
+      "id": "q24",
+      "type": "fill_blank",
+      "sentence": "He has ____ to London twice, and now he is back home.",
+      "media": "🇬🇧",
+      "tts": "He has been to London twice, and now he is back home.",
+      "answer": "been",
+      "word_bank": [
+        "been",
+        "gone",
+        "went",
+        "go"
+      ],
+      "explanation": "'Been to' means he visited and returned. 'Gone to' means he is still away."
+    },
+    {
+      "id": "q25",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "❄️",
+      "tts": "I have never seen snow.",
+      "words": [
+        "I",
+        "have",
+        "never",
+        "seen",
+        "snow."
+      ],
+      "answer": "I have never seen snow.",
+      "explanation": "'Never' goes between 'have' and the past participle."
+    },
+    {
+      "id": "q26",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "📞",
+      "tts": "Did you call your mother last night?",
+      "words": [
+        "Did",
+        "you",
+        "call",
+        "your",
+        "mother",
+        "last",
+        "night?"
+      ],
+      "answer": "Did you call your mother last night?",
+      "explanation": "Past simple question: Did + subject + base verb."
+    },
+    {
+      "id": "q27",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "✏️",
+      "tts": "She has already done her homework.",
+      "words": [
+        "She",
+        "has",
+        "already",
+        "done",
+        "her",
+        "homework."
+      ],
+      "answer": "She has already done her homework.",
+      "explanation": "Subject + has + already + past participle."
+    },
+    {
+      "id": "q28",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🏖️",
+      "tts": "We went to the beach last summer.",
+      "words": [
+        "We",
+        "went",
+        "to",
+        "the",
+        "beach",
+        "last",
+        "summer."
+      ],
+      "answer": "We went to the beach last summer.",
+      "explanation": "'Went' is the past of 'go', used with 'last summer'."
+    },
+    {
+      "id": "q29",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🚁",
+      "tts": "Have you ever flown in a helicopter?",
+      "words": [
+        "Have",
+        "you",
+        "ever",
+        "flown",
+        "in",
+        "a",
+        "helicopter?"
+      ],
+      "answer": "Have you ever flown in a helicopter?",
+      "explanation": "Present perfect question: Have + subject + ever + past participle."
+    },
+    {
+      "id": "q30",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "😴",
+      "tts": "He did not sleep well last night.",
+      "words": [
+        "He",
+        "did",
+        "not",
+        "sleep",
+        "well",
+        "last",
+        "night."
+      ],
+      "answer": "He did not sleep well last night.",
+      "explanation": "Past simple negative: did not + base verb."
+    },
+    {
+      "id": "q31",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🛠️",
+      "tts": "I have not finished my project yet.",
+      "words": [
+        "I",
+        "have",
+        "not",
+        "finished",
+        "my",
+        "project",
+        "yet."
+      ],
+      "answer": "I have not finished my project yet.",
+      "explanation": "Present perfect negative with 'yet' at the end."
+    },
+    {
+      "id": "q32",
+      "type": "scramble",
+      "prompt": "Put the words in the right order:",
+      "media": "🚲",
+      "tts": "How long have you had this bike?",
+      "words": [
+        "How",
+        "long",
+        "have",
+        "you",
+        "had",
+        "this",
+        "bike?"
+      ],
+      "answer": "How long have you had this bike?",
+      "explanation": "'How long' with the present perfect asks about something still true."
+    },
+    {
+      "id": "q33",
+      "type": "matching_pairs",
+      "prompt": "Match the base verb with its past participle:",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "go",
+          "right": "gone"
+        },
+        {
+          "id": "p2",
+          "left": "eat",
+          "right": "eaten"
+        },
+        {
+          "id": "p3",
+          "left": "see",
+          "right": "seen"
+        },
+        {
+          "id": "p4",
+          "left": "write",
+          "right": "written"
+        }
+      ],
+      "explanation": "Past participles are used after 'have' and 'has'."
+    },
+    {
+      "id": "q34",
+      "type": "matching_pairs",
+      "prompt": "Match the base verb with its past simple form:",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "take",
+          "right": "took"
+        },
+        {
+          "id": "p2",
+          "left": "buy",
+          "right": "bought"
+        },
+        {
+          "id": "p3",
+          "left": "fly",
+          "right": "flew"
+        },
+        {
+          "id": "p4",
+          "left": "speak",
+          "right": "spoke"
+        }
+      ],
+      "explanation": "These are irregular past simple forms."
+    },
+    {
+      "id": "q35",
+      "type": "matching_pairs",
+      "prompt": "Match the beginning with the correct ending:",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "I have lived here",
+          "right": "since 2020."
+        },
+        {
+          "id": "p2",
+          "left": "I moved here",
+          "right": "three months ago."
+        },
+        {
+          "id": "p3",
+          "left": "She has just",
+          "right": "left the office."
+        },
+        {
+          "id": "p4",
+          "left": "Have you",
+          "right": "ever tried surfing?"
+        }
+      ],
+      "explanation": "'Since', 'just' and 'ever' go with the present perfect here; 'ago' goes with the past simple."
+    },
+    {
+      "id": "q36",
+      "type": "matching_pairs",
+      "prompt": "Match the sentence with its meaning:",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "She has gone to Rome.",
+          "right": "She is not back yet."
+        },
+        {
+          "id": "p2",
+          "left": "She has been to Rome.",
+          "right": "She visited and returned."
+        },
+        {
+          "id": "p3",
+          "left": "She lived in Rome.",
+          "right": "She does not live there now."
+        },
+        {
+          "id": "p4",
+          "left": "She has lived in Rome since May.",
+          "right": "She still lives there."
+        }
+      ],
+      "explanation": "The tense and verb choice change the meaning."
+    },
+    {
+      "id": "q37",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "I have lost my bag.",
+      "options": [
+        {
+          "label": "I have lost my bag.",
+          "media": "🎒❓"
+        },
+        {
+          "label": "I lost my bag.",
+          "media": "🎒"
+        },
+        {
+          "label": "I have lost my hat.",
+          "media": "🧢"
+        },
+        {
+          "label": "I lose my bag.",
+          "media": "👜"
+        }
+      ],
+      "answer": "I have lost my bag.",
+      "explanation": "You heard 'have lost', the present perfect."
+    },
+    {
+      "id": "q38",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "She visited the zoo.",
+      "options": [
+        {
+          "label": "She visited the zoo.",
+          "media": "🦒"
+        },
+        {
+          "label": "She has visited the zoo.",
+          "media": "🦓"
+        },
+        {
+          "label": "She visits the zoo.",
+          "media": "🐘"
+        },
+        {
+          "label": "She has visited the museum.",
+          "media": "🏛️"
+        }
+      ],
+      "answer": "She visited the zoo.",
+      "explanation": "You heard the past simple 'visited', with no 'has'."
+    },
+    {
+      "id": "q39",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "They have gone home.",
+      "options": [
+        {
+          "label": "They have gone home.",
+          "media": "🏠"
+        },
+        {
+          "label": "They went home.",
+          "media": "🚶"
+        },
+        {
+          "label": "They have come home.",
+          "media": "🚪"
+        },
+        {
+          "label": "They go home.",
+          "media": "🏡"
+        }
+      ],
+      "answer": "They have gone home.",
+      "explanation": "You heard 'have gone', the present perfect of 'go'."
+    },
+    {
+      "id": "q40",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "Did you see it?",
+      "options": [
+        {
+          "label": "Did you see it?",
+          "media": "👀"
+        },
+        {
+          "label": "Have you seen it?",
+          "media": "🔍"
+        },
+        {
+          "label": "Do you see it?",
+          "media": "👓"
+        },
+        {
+          "label": "Did you say it?",
+          "media": "💬"
+        }
+      ],
+      "answer": "Did you see it?",
+      "explanation": "This is a past simple question with 'did'."
+    },
+    {
+      "id": "q41",
+      "type": "listen_and_pick",
+      "prompt": "Tap the speaker and choose what you hear:",
+      "tts": "He has broken a cup.",
+      "options": [
+        {
+          "label": "He has broken a cup.",
+          "media": "☕"
+        },
+        {
+          "label": "He broke a cup.",
+          "media": "🥤"
+        },
+        {
+          "label": "He has bought a cup.",
+          "media": "🛍️"
+        },
+        {
+          "label": "He breaks a cup.",
+          "media": "🍵"
+        }
+      ],
+      "answer": "He has broken a cup.",
+      "explanation": "You heard 'has broken', the present perfect of 'break'."
+    },
+    {
+      "id": "q42",
+      "type": "word_builder",
+      "prompt": "Spell the past participle of 'eat':",
+      "media": "🍎",
+      "tts": "eaten",
+      "answer": "EATEN",
+      "letters": [
+        "E",
+        "A",
+        "T",
+        "E",
+        "N",
+        "D",
+        "S"
+      ],
+      "explanation": "eat, ate, eaten."
+    },
+    {
+      "id": "q43",
+      "type": "word_builder",
+      "prompt": "Spell the past simple of 'buy':",
+      "media": "🛒",
+      "tts": "bought",
+      "answer": "BOUGHT",
+      "letters": [
+        "B",
+        "O",
+        "U",
+        "G",
+        "H",
+        "T",
+        "A",
+        "Y"
+      ],
+      "explanation": "buy, bought, bought."
+    },
+    {
+      "id": "q44",
+      "type": "word_builder",
+      "prompt": "Spell the past participle of 'swim':",
+      "media": "🏊",
+      "tts": "swum",
+      "answer": "SWUM",
+      "letters": [
+        "S",
+        "W",
+        "U",
+        "M",
+        "A",
+        "I"
+      ],
+      "explanation": "swim, swam, swum."
+    },
+    {
+      "id": "q45",
+      "type": "word_builder",
+      "prompt": "Spell the past simple of 'catch':",
+      "media": "🎣",
+      "tts": "caught",
+      "answer": "CAUGHT",
+      "letters": [
+        "C",
+        "A",
+        "U",
+        "G",
+        "H",
+        "T",
+        "E",
+        "O"
+      ],
+      "explanation": "catch, caught, caught."
+    },
+    {
+      "id": "q46",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "📅",
+      "statement": "I have seen him yesterday.",
+      "tts": "I have seen him yesterday.",
+      "answer": false,
+      "explanation": "'Yesterday' is a finished time. Say: 'I saw him yesterday.'"
+    },
+    {
+      "id": "q47",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "🏢",
+      "statement": "She has worked here since April.",
+      "tts": "She has worked here since April.",
+      "answer": true,
+      "explanation": "'Since April' correctly takes the present perfect."
+    },
+    {
+      "id": "q48",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "🍝",
+      "statement": "Did you ever went to Italy?",
+      "tts": "Did you ever went to Italy?",
+      "answer": false,
+      "explanation": "After 'did', use the base verb. Say: 'Have you ever been to Italy?'"
+    },
+    {
+      "id": "q49",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "🌙",
+      "statement": "We didn't go out last night.",
+      "tts": "We didn't go out last night.",
+      "answer": true,
+      "explanation": "Past simple negative with a finished time is correct."
+    },
+    {
+      "id": "q50",
+      "type": "true_false_flash",
+      "prompt": "Is this sentence grammatically correct?",
+      "media": "🏫",
+      "statement": "He has went to school.",
+      "tts": "He has went to school.",
+      "answer": false,
+      "explanation": "The past participle of 'go' is 'gone'. Say: 'He has gone to school.'"
+    }
+  ]
+}
