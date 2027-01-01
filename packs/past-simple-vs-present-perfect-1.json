@@ -13,7 +13,6 @@
       "type": "multiple_choice",
       "prompt": "I ____ my grandparents last weekend.",
       "media": "👵👴",
-      "tts": "I blank my grandparents last weekend.",
       "options": [
         "visited",
         "have visited",
@@ -28,7 +27,6 @@
       "type": "multiple_choice",
       "prompt": "She ____ sushi before. This is her first time.",
       "media": "🍣",
-      "tts": "She blank sushi before. This is her first time.",
       "options": [
         "has never eaten",
         "never ate yesterday",
@@ -43,7 +41,6 @@
       "type": "multiple_choice",
       "prompt": "When ____ to this city?",
       "media": "🏙️",
-      "tts": "When blank to this city?",
       "options": [
         "did you move",
         "have you moved",
@@ -58,7 +55,6 @@
       "type": "multiple_choice",
       "prompt": "We ____ in this house since 2015.",
       "media": "🏠",
-      "tts": "We blank in this house since 2015.",
       "options": [
         "have lived",
         "lived",
@@ -73,7 +69,6 @@
       "type": "multiple_choice",
       "prompt": "Shakespeare ____ many plays.",
       "media": "🎭",
-      "tts": "Shakespeare blank many plays.",
       "options": [
         "wrote",
         "has written",
@@ -88,7 +83,6 @@
       "type": "multiple_choice",
       "prompt": "I can't open the door. I ____ my key.",
       "media": "🔑",
-      "tts": "I can't open the door. I blank my key.",
       "options": [
         "have lost",
         "lose",
@@ -103,7 +97,6 @@
       "type": "multiple_choice",
       "prompt": "____ your homework yet?",
       "media": "📚",
-      "tts": "blank your homework yet?",
       "options": [
         "Have you finished",
         "Did you finished",
@@ -118,7 +111,6 @@
       "type": "multiple_choice",
       "prompt": "He ____ to Japan three years ago.",
       "media": "🗾",
-      "tts": "He blank to Japan three years ago.",
       "options": [
         "went",
         "has gone",
@@ -133,7 +125,6 @@
       "type": "multiple_choice",
       "prompt": "It is the best film I ____.",
       "media": "🎬",
-      "tts": "It is the best film I blank.",
       "options": [
         "have ever seen",
         "ever saw yesterday",
@@ -148,7 +139,6 @@
       "type": "multiple_choice",
       "prompt": "They ____ married for ten years, and they are still very happy.",
       "media": "💍",
-      "tts": "They blank married for ten years, and they are still very happy.",
       "options": [
         "have been",
         "were",
@@ -163,7 +153,6 @@
       "type": "multiple_choice",
       "prompt": "I ____ Tom at the party last night.",
       "media": "🎉",
-      "tts": "I blank Tom at the party last night.",
       "options": [
         "saw",
         "have seen",
@@ -178,7 +167,6 @@
       "type": "multiple_choice",
       "prompt": "Look! Someone ____ the window.",
       "media": "🪟",
-      "tts": "Look! Someone blank the window.",
       "options": [
         "has broken",
         "breaks",
