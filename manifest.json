@@ -13,6 +13,13 @@
       "icon": "🎨",
       "color": "#4EA8DE",
       "url": "packs/colors-shapes-1.json"
+    },
+    {
+      "id": "past-simple-vs-present-perfect-1",
+      "title": "Past Simple vs Present Perfect",
+      "icon": "⏳",
+      "color": "#4EA8DE",
+      "url": "packs/past-simple-vs-present-perfect-1.json"
     }
   ]
 }
